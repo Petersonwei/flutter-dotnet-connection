@@ -1,0 +1,24 @@
+# ASP.NET Core
+TestApi/bin/
+TestApi/obj/
+
+# Flutter
+flutter_app/.dart_tool/
+flutter_app/.packages
+flutter_app/build/
+flutter_app/.flutter-plugins
+flutter_app/.flutter-plugins-dependencies
+flutter_app/pubspec.lock
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
